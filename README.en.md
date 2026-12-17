@@ -1,8 +1,17 @@
 # Wall Go II AI Win-Rate Analyzer
 
-An implementation of **Wall Go II (벽바둑 2)**—the 7×7 board game featured as the Day 4 Prison Match in *The Devil's Plan: Dead Again*—paired with an **MCTS (Monte Carlo Tree Search) + heuristic rollout** engine that tracks real-time **RED (first) / BLUE (second) win-rate shifts** and recommends the **Top 3 moves** on every turn.
+<img src="assets/full-screenshot.png" alt="Full screenshot of Wall Go II AI Win-Rate Analyzer" width="800" />
+
+An implementation of **Wall Go II (벽바둑 2)**—the 7×7 board game featured as the Day 4 Prison Match in _The Devil's Plan: Dead Again_—paired with an **MCTS (Monte Carlo Tree Search) + heuristic rollout** engine that tracks real-time **RED (first) / BLUE (second) win-rate shifts** and recommends the **Top 3 moves** on every turn.
 
 🌐 **Play Online:** [https://hj7321.github.io/Wall-go-2-AI-Analyzer/](https://hj7321.github.io/Wall-go-2-AI-Analyzer/)
+
+## Table of Contents
+
+- [Key Features](#Key-Features)
+- [How MCTS AI Works & How It's Built Into This App](#How-MCTS-AI-Works-&-How-It's-Built-Into-This-App)
+- [Project Structure](#Project-Structure)
+- [How to Run](#How-to-Run)
 
 ## Key Features
 

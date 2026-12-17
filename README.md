@@ -1,8 +1,17 @@
 # Wall Go II (벽바둑 2) AI Win-Rate Analyzer
 
+<img src="assets/full-screenshot.png" alt="벽바둑 2 AI 승률 분석기 전체 화면" width="800" />
+
 〈데블스 플랜: 데드 어게인〉에서 4일차 감옥 매치로 나온 게임인 7×7 보드 기반의 **벽바둑 2(Wall Go II)** 규칙을 구현하고, 매 수마다 **MCTS(Monte Carlo Tree Search) + 휴리스틱 롤아웃**으로 **선(RED) / 후(BLUE) 승률 변화**와 **Top 3 추천 수**를 실시간으로 분석하는 프로젝트입니다.
 
 🌐 **웹에서 바로 실행하기:** [https://hj7321.github.io/Wall-go-2-AI-Analyzer/](https://hj7321.github.io/Wall-go-2-AI-Analyzer/)
+
+## 목차
+
+- [주요 기능](#주요-기능)
+- [MCTS AI 동작 원리 및 프로그램 적용 방식](#MCTS-AI-동작-원리-및-프로그램-적용-방식)
+- [폴더 구조](#폴더-구조)
+- [실행 방법](#실행-방법)
 
 ## 주요 기능
 
